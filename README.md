@@ -1,0 +1,33 @@
+# Project templates
+
+by RisovoePole
+
+## About this repo
+
+This repo is a small templates with [flakes](https://github.com/NixOS/nixpkgs).
+
+## What it does?
+
+It helps to don't make same actions every time for set up an environment for the right programming language.
+
+## How to use it?
+
+- If you have nix:
+
+  ``` bash
+  nix flake init -t github:ТВОЙ_НИК/my-templates#kotlin
+  git init && git add -A   # flake видит только tracked-файлы
+  ```
+
+- Other method:
+
+  ``` bash
+  git clone --filter=blob:none --no-checkout <url> folder-name
+  cd folder-name
+  ```
+
+## Can't find template for some language?
+
+This repo will be slowly updated for more languages.
+
+But if you don't want to wait you can do it yourself by contibuiting this repo!

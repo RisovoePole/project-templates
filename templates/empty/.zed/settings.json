@@ -1,0 +1,21 @@
+// {
+//   "lsp": {
+//     "lsp-name": {
+//       "initialization_options": {
+//         "settings": {
+//           "language-name": {
+//             "autobuild": { "enabled": true },
+//             "completion": {
+//               "guessMethodArguments": true,
+//             },
+//           },
+//         },
+//       },
+//     },
+//   },
+//   "languages": {
+//     "language-name": {
+//       "language_servers": ["lsp-name"],
+//     },
+//   },
+// }
