@@ -1,0 +1,25 @@
+default: run
+
+# Build and test
+build:
+    ./gradlew build
+
+# do tests
+test:
+    ./gradlew test --rerun-tasks
+
+# App run
+run:
+    ./gradlew run
+
+# App run without full rebuild
+start:
+    ./gradlew run --quiet
+
+# Full and clean rebuild
+rebuild:
+    ./gradlew clean build
+
+# Delete compiled files
+clean:
+    ./gradlew clean

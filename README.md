@@ -16,7 +16,7 @@ It helps to don't make same actions every time for set up an environment for the
 
   ``` bash
   nix flake init -t github:ТВОЙ_НИК/my-templates#kotlin
-  git init && git add -A   # flake видит только tracked-файлы
+  git init && git add -A # don't forget to put files in index for flake to see them!
   ```
 
 - Other method:
