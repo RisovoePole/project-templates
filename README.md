@@ -15,14 +15,14 @@ It helps to don't make same actions every time for set up an environment for the
 - If you have nix:
 
   ``` bash
-  nix flake init -t github:ТВОЙ_НИК/my-templates#kotlin
+  nix flake init -t github:RisovoePole/project-templates#java
   git init && git add -A # don't forget to put files in index for flake to see them!
   ```
 
 - Other method:
 
   ``` bash
-  git clone --filter=blob:none --no-checkout <url> folder-name
+  git clone --filter=blob:none --no-checkout <https://github.com/RisovoePole/project-templates/templates/java-gradle> folder-name
   cd folder-name
   ```
 
